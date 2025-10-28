@@ -1,0 +1,12 @@
+@use  "../abstracts/variables" as var;  
+
+@font-face {
+    font-family: var.$fontregular;
+    src: url(../fonts/Roboto/static/Roboto-Regular.ttf);
+}
+
+@font-face {
+    font-family: var.$fontbold;
+    src: url(../fonts/Roboto/static/Roboto-Bold.ttf);
+}
+

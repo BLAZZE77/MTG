@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+}
+
+li {
+  list-style: none;
+  list-style-type: none;
+}
+
+a:hover,
+a:visited,
+a:link,
+a,
+a:active {
+  text-decoration: none;
+  font-family: "roboto regular";
+}
+
+p {
+  font-family: "roboto regular";
+}
+
+@font-face {
+  font-family: "roboto regular";
+  src: url(../fonts/Roboto/static/Roboto-Regular.ttf);
+}
+@font-face {
+  font-family: "roboto bold";
+  src: url(../fonts/Roboto/static/Roboto-Bold.ttf);
+}
+.container {
+  margin-left: 20px;
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+.btn {
+  background-color: #C93814;
+  padding-left: 14px;
+  padding-right: 14px;
+  padding: 7px 15px;
+  border-radius: 6px;
+}
+
+.promobtn {
+  color: black;
+  background-color: #fff;
+  padding-left: 14px;
+  padding-right: 14px;
+  padding: 14px 20px;
+  border-radius: 8px;
+}
+.promobtn a:hover,
+.promobtn a:visited,
+.promobtn a:link,
+.promobtn a,
+.promobtn a:active {
+  text-decoration: none;
+  color: #0E0E0E;
+}
+
+.promobanner {
+  background-color: #C93814;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  padding: 0.2em 9em;
+  color: #fff;
+}
+.promobanner .promobtn {
+  color: #fff;
+}
+
+.news {
+  background-color: #0E0E0E;
+}
+.news .titlesub {
+  text-align: center;
+}
+.news .titlesub h2 {
+  color: #C93814;
+  font-family: "roboto bold";
+}
+.news .titlesub p {
+  color: #fff;
+  font-family: "roboto regular";
+}
+.news .contcard {
+  margin-top: 3em;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+  color: #fff;
+  justify-content: center;
+}
+.news .contcard .cardnews {
+  border: white 1px solid;
+}
+header {
+  background-color: #0A0B0D;
+  background-size: cover;
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  padding: 2em 9em;
+}
+header .headerlogo {
+  display: flex;
+}
+header .navtexte {
+  width: 70%;
+  display: flex;
+  gap: 2vh;
+  align-items: center;
+  position: relative;
+}
+header .navtexte a {
+  color: #fff;
+  font-family: "roboto regular", sans-serif;
+}
+
+.hero {
+  background-image: url(../img/banner.webp);
+  padding: 300px 0;
+  background-repeat: no-repeat;
+}
+.hero .cardhero {
+  background-color: rgba(233, 233, 233, 0.637);
+  backdrop-filter: blur(3px);
+  padding: 40px;
+  border-radius: 7px;
+  margin-right: 1000px;
+  margin-left: 200px;
+  margin-bottom: 100px;
+}
+.hero .cardhero h1 {
+  color: #C93814;
+}
+
+/* DESCRIPTION */
+
+/*# sourceMappingURL=main.css.map */

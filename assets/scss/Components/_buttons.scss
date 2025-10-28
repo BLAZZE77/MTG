@@ -1,0 +1,28 @@
+@use  "../abstracts/variables" as var;  
+
+.btn {
+    background-color: var.$coloraccent ;
+    padding-left: 14px;
+    padding-right: 14px;
+    padding: 7px 15px;
+    border-radius: 6px;
+ 
+}
+
+.promobtn {
+    color: black;
+    background-color: var.$color-white ;
+    padding-left: 14px;
+    padding-right: 14px;
+    padding: 14px 20px;
+    border-radius: 8px;
+    
+    a:hover,
+    a:visited,
+    a:link, 
+    a,
+    a:active {
+        text-decoration: none ;
+        color: var.$color-black ;
+}
+}

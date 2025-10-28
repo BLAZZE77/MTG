@@ -1,0 +1,24 @@
+@use  "../abstracts/variables" as var;  
+
+
+.hero {
+    background-image: url(../img/banner.webp) ;
+    padding: 300px 0;
+    background-repeat: no-repeat;
+
+    .cardhero {
+        background-color: var.$colorblur; 
+        backdrop-filter: blur(3px);
+        padding: 40px;
+        border-radius: 7px;
+        margin-right: 1000px;
+        margin-left: 200px;
+        margin-bottom: 100px;
+    
+        h1 {
+            color: var.$coloraccent ;
+            
+        }
+    }
+}
+    
